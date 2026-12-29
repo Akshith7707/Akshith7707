@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Akshith Reddy Ponna
 
-<!--
-**Akshith7707/Akshith7707** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm targeting AI engineering, backend, full-stack and SDE roles. This GitHub includes Python and TypeScript projects.
 
-Here are some ideas to get you started:
+## Selected repositories
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[URL-shortner](https://github.com/Akshith7707/URL-shortner)** — A serverless URL shortener using AWS CDK (TypeScript), API Gateway, Lambda and DynamoDB, with a local runtime and tests.
+
+**[CROPCARE](https://github.com/Akshith7707/cropcaree1)** — A course-project web app for crop recommendations, disease detection and fertilizer advice.
+
+## More about my work
+
+My [portfolio](https://itsakshith.dev) includes AI product, web platform and automation case studies.
+
+[LinkedIn](https://www.linkedin.com/in/akshith-reddy-2675ab202/) | [LeetCode](https://leetcode.com/u/user3868OK/)
